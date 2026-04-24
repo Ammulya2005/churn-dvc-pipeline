@@ -1,0 +1,5 @@
+outs:
+- md5: fe292ff0768a291362173db4b65c950a
+  size: 976905
+  hash: md5
+  path: Telecom Customer Churn.csv
